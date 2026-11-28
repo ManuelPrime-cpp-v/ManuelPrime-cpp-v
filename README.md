@@ -765,17 +765,9 @@ current_objective: "Measure. Understand. Optimize."
 
 ### Credits & Acknowledgments
 
-<div align="center">
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="lowlighter/metrics" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="jamesgeorge007/github-activity-readme" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="athul/waka-readme" />
-  </a>
-</div>
+* **[@lowlighter](https://github.com)** — metrics
+* **[@jamesgeorge007](https://github.com)** — github-activity-readme
+* **[@athul](https://github.com)** — waka-readme
 
 
 ### `0x07` // LIVE LAB ACTIVITY
