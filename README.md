@@ -768,9 +768,3 @@ current_objective: "Measure. Understand. Optimize."
 * **[@lowlighter](https://github.com)** — metrics
 * **[@jamesgeorge007](https://github.com)** — github-activity-readme
 * **[@athul](https://github.com)** — waka-readme
-
-
-### `0x07` // LIVE LAB ACTIVITY
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
