@@ -15,7 +15,7 @@ jobs:
         with:
           filename: assets/github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          user: ManuelPrime-cpp-v
+          user: ravensbjorn
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Africa/Nairobi
