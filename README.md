@@ -1,6 +1,16 @@
 # ⚔️ RAVENSBJORN — DASH
 ### INTELLIGENT SPEED · PERSONAL COMMAND CENTER
 
+### ᛟ Identity & Engineering Philosophy
+> *Mind of the Raven. Strength of the Bear. Endurance of the North.*
+
+**RAVENSBJORN — INTELLIGENT SPEED** represents the union of analytical observation, resilient execution, and disciplined endurance.
+
+* **Analyze before optimizing:** Understand the system deeply, locate the true bottleneck, and measure before making assumptions.
+* **Depth over complexity:** Achieve performance through architectural clarity rather than unnecessary abstraction.
+* **Long-term craft:** Building toward **Computational Performance Engineering**—bridging low-level software, compilers, and hardware architecture with quiet precision.
+
+
 <p align="center">
   <img src="./Ravensbjorn-banner.png" alt="Ravensbjorn — Intelligent Speed" width="100%">
 </p>
